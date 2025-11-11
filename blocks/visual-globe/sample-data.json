@@ -1,0 +1,65 @@
+[
+    {
+        "city": "San Francisco",
+        "country": "USA",
+        "lat": 37.7749,
+        "lng": -122.4194,
+        "views": 42000,
+        "likes": 11000,
+        "avgTime": 3.6
+    },
+    {
+        "city": "London",
+        "country": "UK",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "views": 35000,
+        "likes": 8000,
+        "avgTime": 3.2
+    },
+    {
+        "city": "New Delhi",
+        "country": "India",
+        "lat": 28.6139,
+        "lng": 77.209,
+        "views": 68000,
+        "likes": 15000,
+        "avgTime": 4.1
+    },
+    {
+        "city": "Tokyo",
+        "country": "Japan",
+        "lat": 35.6895,
+        "lng": 139.6917,
+        "views": 56000,
+        "likes": 13000,
+        "avgTime": 3.9
+    },
+    {
+        "city": "Sydney",
+        "country": "Australia",
+        "lat": -33.8688,
+        "lng": 151.2093,
+        "views": 29000,
+        "likes": 7000,
+        "avgTime": 3.3
+    },
+    {
+        "city": "Berlin",
+        "country": "Germany",
+        "lat": 52.52,
+        "lng": 13.405,
+        "views": 22000,
+        "likes": 5000,
+        "avgTime": 2.8
+    },
+    {
+        "city": "São Paulo",
+        "country": "Brazil",
+        "lat": -23.5505,
+        "lng": -46.6333,
+        "views": 26000,
+        "likes": 6000,
+        "avgTime": 3.1
+    }
+]
